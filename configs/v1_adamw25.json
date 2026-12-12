@@ -1,0 +1,26 @@
+{
+  "model_type": "v1",
+  "epochs": 25,
+  "batch_size": 64,
+  "lr": 0.001,
+  "optimizer": "AdamW",
+  "weight_decay": 0.01,
+  "scheduler": "none",
+  "patience": 5,
+  "augmentation": false,
+  "seed": 42,
+  "device": "auto",
+  "workers": 0,
+  "threads": 8,
+  "architecture": {
+    "num_classes": 39,
+    "channels": [32, 64, 128, 256],
+    "kernel_size": 3,
+    "batch_norm": true,
+    "activation": "relu",
+    "dropout": 0.2,
+    "head_hidden_dim": null,
+    "convs_per_block": 2
+  },
+  "allow_custom_architecture": false
+}

@@ -1,0 +1,13 @@
+{
+  "status": "predeclared before seed-7 training",
+  "seed": 7,
+  "training_profile": "configs/phase4_plateau_seed7.json",
+  "maximum_epochs": 25,
+  "checkpoint_selection": "macro-F1, lower CE, higher accuracy, earlier epoch",
+  "bn_estimator": "cumulative",
+  "bn_shuffle_seed": 31415,
+  "bn_training_batch_size": 64,
+  "reason": "Repeat strongest seed-42 scheduler/CMA procedure; no seed-7 result inspected before choosing estimator",
+  "manifest_sha256": "ff7d6cdc4b7fc522be5b75722d13b86870a28f9fb52e6da25d240b1fb3ccd914",
+  "test_evaluated": false
+}

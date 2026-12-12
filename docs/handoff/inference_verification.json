@@ -1,0 +1,8 @@
+{
+  "source_phase": 10,
+  "training_only_sentinels": 39,
+  "one_per_class": true,
+  "logits_exactly_equal": true,
+  "max_absolute_logit_difference": 0,
+  "sealed_test_accessed": false
+}

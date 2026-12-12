@@ -1,0 +1,33 @@
+{
+  "model_type": "v1",
+  "epochs": 5,
+  "batch_size": 64,
+  "lr": 0.001,
+  "optimizer": "Adam",
+  "weight_decay": 0.0,
+  "scheduler": "none",
+  "patience": null,
+  "augmentation": true,
+  "noise_std_max": 0.05,
+  "seed": 42,
+  "device": "auto",
+  "workers": 0,
+  "threads": 8,
+  "architecture": {
+    "num_classes": 39,
+    "channels": [
+      32,
+      64,
+      128,
+      256
+    ],
+    "kernel_size": 3,
+    "batch_norm": true,
+    "activation": "relu",
+    "dropout": 0.2,
+    "head_hidden_dim": null,
+    "convs_per_block": 2,
+    "first_pool": "max"
+  },
+  "allow_custom_architecture": false
+}

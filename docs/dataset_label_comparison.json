@@ -1,0 +1,354 @@
+{
+  "official_dataset": "DScomp380/plant_village",
+  "official_revision": "5ce680f815ea9fab7b6f8346ae4c71e7099696a5",
+  "official_classes": 39,
+  "prototype_classes": 38,
+  "missing_from_archive": [
+    "Background_without_leaves"
+  ],
+  "comparisons": [
+    {
+      "prototype_index": 0,
+      "prototype_name": "Apple___Apple_scab",
+      "official_index": 0,
+      "official_name": "Apple___Apple_scab",
+      "name_match": "exact",
+      "archive_count": 630,
+      "official_count": 630
+    },
+    {
+      "prototype_index": 1,
+      "prototype_name": "Apple___Black_rot",
+      "official_index": 1,
+      "official_name": "Apple___Black_rot",
+      "name_match": "exact",
+      "archive_count": 621,
+      "official_count": 621
+    },
+    {
+      "prototype_index": 2,
+      "prototype_name": "Apple___Cedar_apple_rust",
+      "official_index": 2,
+      "official_name": "Apple___Cedar_apple_rust",
+      "name_match": "exact",
+      "archive_count": 275,
+      "official_count": 275
+    },
+    {
+      "prototype_index": 3,
+      "prototype_name": "Apple___healthy",
+      "official_index": 3,
+      "official_name": "Apple___healthy",
+      "name_match": "exact",
+      "archive_count": 1645,
+      "official_count": 1645
+    },
+    {
+      "prototype_index": 4,
+      "prototype_name": "Blueberry___healthy",
+      "official_index": 5,
+      "official_name": "Blueberry___healthy",
+      "name_match": "exact",
+      "archive_count": 1502,
+      "official_count": 1502
+    },
+    {
+      "prototype_index": 5,
+      "prototype_name": "Cherry_(including_sour)___Powdery_mildew",
+      "official_index": 6,
+      "official_name": "Cherry___Powdery_mildew",
+      "name_match": "explicit alias for Farhan review",
+      "archive_count": 1052,
+      "official_count": 1052
+    },
+    {
+      "prototype_index": 6,
+      "prototype_name": "Cherry_(including_sour)___healthy",
+      "official_index": 7,
+      "official_name": "Cherry___healthy",
+      "name_match": "explicit alias for Farhan review",
+      "archive_count": 854,
+      "official_count": 854
+    },
+    {
+      "prototype_index": 7,
+      "prototype_name": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+      "official_index": 8,
+      "official_name": "Corn___Cercospora_leaf_spot Gray_leaf_spot",
+      "name_match": "explicit alias for Farhan review",
+      "archive_count": 513,
+      "official_count": 513
+    },
+    {
+      "prototype_index": 8,
+      "prototype_name": "Corn_(maize)___Common_rust_",
+      "official_index": 9,
+      "official_name": "Corn___Common_rust",
+      "name_match": "explicit alias for Farhan review",
+      "archive_count": 1192,
+      "official_count": 1192
+    },
+    {
+      "prototype_index": 9,
+      "prototype_name": "Corn_(maize)___Northern_Leaf_Blight",
+      "official_index": 10,
+      "official_name": "Corn___Northern_Leaf_Blight",
+      "name_match": "explicit alias for Farhan review",
+      "archive_count": 985,
+      "official_count": 985
+    },
+    {
+      "prototype_index": 10,
+      "prototype_name": "Corn_(maize)___healthy",
+      "official_index": 11,
+      "official_name": "Corn___healthy",
+      "name_match": "explicit alias for Farhan review",
+      "archive_count": 1162,
+      "official_count": 1162
+    },
+    {
+      "prototype_index": 11,
+      "prototype_name": "Grape___Black_rot",
+      "official_index": 12,
+      "official_name": "Grape___Black_rot",
+      "name_match": "exact",
+      "archive_count": 1180,
+      "official_count": 1180
+    },
+    {
+      "prototype_index": 12,
+      "prototype_name": "Grape___Esca_(Black_Measles)",
+      "official_index": 13,
+      "official_name": "Grape___Esca_(Black_Measles)",
+      "name_match": "exact",
+      "archive_count": 1383,
+      "official_count": 1383
+    },
+    {
+      "prototype_index": 13,
+      "prototype_name": "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)",
+      "official_index": 14,
+      "official_name": "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)",
+      "name_match": "exact",
+      "archive_count": 1076,
+      "official_count": 1076
+    },
+    {
+      "prototype_index": 14,
+      "prototype_name": "Grape___healthy",
+      "official_index": 15,
+      "official_name": "Grape___healthy",
+      "name_match": "exact",
+      "archive_count": 423,
+      "official_count": 423
+    },
+    {
+      "prototype_index": 15,
+      "prototype_name": "Orange___Haunglongbing_(Citrus_greening)",
+      "official_index": 16,
+      "official_name": "Orange___Haunglongbing_(Citrus_greening)",
+      "name_match": "exact",
+      "archive_count": 5507,
+      "official_count": 5507
+    },
+    {
+      "prototype_index": 16,
+      "prototype_name": "Peach___Bacterial_spot",
+      "official_index": 17,
+      "official_name": "Peach___Bacterial_spot",
+      "name_match": "exact",
+      "archive_count": 2297,
+      "official_count": 2297
+    },
+    {
+      "prototype_index": 17,
+      "prototype_name": "Peach___healthy",
+      "official_index": 18,
+      "official_name": "Peach___healthy",
+      "name_match": "exact",
+      "archive_count": 360,
+      "official_count": 360
+    },
+    {
+      "prototype_index": 18,
+      "prototype_name": "Pepper,_bell___Bacterial_spot",
+      "official_index": 19,
+      "official_name": "Pepper,_bell___Bacterial_spot",
+      "name_match": "exact",
+      "archive_count": 997,
+      "official_count": 997
+    },
+    {
+      "prototype_index": 19,
+      "prototype_name": "Pepper,_bell___healthy",
+      "official_index": 20,
+      "official_name": "Pepper,_bell___healthy",
+      "name_match": "exact",
+      "archive_count": 1478,
+      "official_count": 1477
+    },
+    {
+      "prototype_index": 20,
+      "prototype_name": "Potato___Early_blight",
+      "official_index": 21,
+      "official_name": "Potato___Early_blight",
+      "name_match": "exact",
+      "archive_count": 1000,
+      "official_count": 1000
+    },
+    {
+      "prototype_index": 21,
+      "prototype_name": "Potato___Late_blight",
+      "official_index": 22,
+      "official_name": "Potato___Late_blight",
+      "name_match": "exact",
+      "archive_count": 1000,
+      "official_count": 1000
+    },
+    {
+      "prototype_index": 22,
+      "prototype_name": "Potato___healthy",
+      "official_index": 23,
+      "official_name": "Potato___healthy",
+      "name_match": "exact",
+      "archive_count": 152,
+      "official_count": 152
+    },
+    {
+      "prototype_index": 23,
+      "prototype_name": "Raspberry___healthy",
+      "official_index": 24,
+      "official_name": "Raspberry___healthy",
+      "name_match": "exact",
+      "archive_count": 371,
+      "official_count": 371
+    },
+    {
+      "prototype_index": 24,
+      "prototype_name": "Soybean___healthy",
+      "official_index": 25,
+      "official_name": "Soybean___healthy",
+      "name_match": "exact",
+      "archive_count": 5090,
+      "official_count": 5090
+    },
+    {
+      "prototype_index": 25,
+      "prototype_name": "Squash___Powdery_mildew",
+      "official_index": 26,
+      "official_name": "Squash___Powdery_mildew",
+      "name_match": "exact",
+      "archive_count": 1835,
+      "official_count": 1835
+    },
+    {
+      "prototype_index": 26,
+      "prototype_name": "Strawberry___Leaf_scorch",
+      "official_index": 27,
+      "official_name": "Strawberry___Leaf_scorch",
+      "name_match": "exact",
+      "archive_count": 1109,
+      "official_count": 1109
+    },
+    {
+      "prototype_index": 27,
+      "prototype_name": "Strawberry___healthy",
+      "official_index": 28,
+      "official_name": "Strawberry___healthy",
+      "name_match": "exact",
+      "archive_count": 456,
+      "official_count": 456
+    },
+    {
+      "prototype_index": 28,
+      "prototype_name": "Tomato___Bacterial_spot",
+      "official_index": 29,
+      "official_name": "Tomato___Bacterial_spot",
+      "name_match": "exact",
+      "archive_count": 2127,
+      "official_count": 2127
+    },
+    {
+      "prototype_index": 29,
+      "prototype_name": "Tomato___Early_blight",
+      "official_index": 30,
+      "official_name": "Tomato___Early_blight",
+      "name_match": "exact",
+      "archive_count": 1000,
+      "official_count": 1000
+    },
+    {
+      "prototype_index": 30,
+      "prototype_name": "Tomato___Late_blight",
+      "official_index": 31,
+      "official_name": "Tomato___Late_blight",
+      "name_match": "exact",
+      "archive_count": 1909,
+      "official_count": 1909
+    },
+    {
+      "prototype_index": 31,
+      "prototype_name": "Tomato___Leaf_Mold",
+      "official_index": 32,
+      "official_name": "Tomato___Leaf_Mold",
+      "name_match": "exact",
+      "archive_count": 952,
+      "official_count": 952
+    },
+    {
+      "prototype_index": 32,
+      "prototype_name": "Tomato___Septoria_leaf_spot",
+      "official_index": 33,
+      "official_name": "Tomato___Septoria_leaf_spot",
+      "name_match": "exact",
+      "archive_count": 1771,
+      "official_count": 1771
+    },
+    {
+      "prototype_index": 33,
+      "prototype_name": "Tomato___Spider_mites Two-spotted_spider_mite",
+      "official_index": 34,
+      "official_name": "Tomato___Spider_mites Two-spotted_spider_mite",
+      "name_match": "exact",
+      "archive_count": 1676,
+      "official_count": 1676
+    },
+    {
+      "prototype_index": 34,
+      "prototype_name": "Tomato___Target_Spot",
+      "official_index": 35,
+      "official_name": "Tomato___Target_Spot",
+      "name_match": "exact",
+      "archive_count": 1404,
+      "official_count": 1404
+    },
+    {
+      "prototype_index": 35,
+      "prototype_name": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+      "official_index": 36,
+      "official_name": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+      "name_match": "exact",
+      "archive_count": 5357,
+      "official_count": 5357
+    },
+    {
+      "prototype_index": 36,
+      "prototype_name": "Tomato___Tomato_mosaic_virus",
+      "official_index": 37,
+      "official_name": "Tomato___Tomato_mosaic_virus",
+      "name_match": "exact",
+      "archive_count": 373,
+      "official_count": 373
+    },
+    {
+      "prototype_index": 37,
+      "prototype_name": "Tomato___healthy",
+      "official_index": 38,
+      "official_name": "Tomato___healthy",
+      "name_match": "exact",
+      "archive_count": 1591,
+      "official_count": 1591
+    }
+  ],
+  "note": "Names compared only; no images or checkpoint outputs were relabelled. Alias correspondences require team review."
+}

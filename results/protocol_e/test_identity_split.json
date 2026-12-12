@@ -1,0 +1,207 @@
+{
+  "source_results_manifest_sha256": "b862a2c623ed5965b4ab23bfa160d438471d90953deb882be510ad37bfa04fde",
+  "definition": "resolved = row id in manifest author_resolved_row_ids (confirmed physical-leaf identity)",
+  "resolved": {
+    "rows": 6371,
+    "correct": 6250,
+    "accuracy": 0.9810076911002982,
+    "accuracy_95ci": [
+      0.9773545283674698,
+      0.9840811251866515
+    ],
+    "classes_present": 31,
+    "macro_f1_present_classes": 0.977996289730072,
+    "per_class_recall": {
+      "Apple___Apple_scab": {
+        "correct": 91,
+        "support": 94
+      },
+      "Apple___Black_rot": {
+        "correct": 91,
+        "support": 93
+      },
+      "Apple___Cedar_apple_rust": {
+        "correct": 41,
+        "support": 41
+      },
+      "Apple___healthy": {
+        "correct": 246,
+        "support": 247
+      },
+      "Blueberry___healthy": {
+        "correct": 223,
+        "support": 225
+      },
+      "Cherry___Powdery_mildew": {
+        "correct": 125,
+        "support": 158
+      },
+      "Cherry___healthy": {
+        "correct": 127,
+        "support": 128
+      },
+      "Grape___Black_rot": {
+        "correct": 176,
+        "support": 177
+      },
+      "Grape___Esca_(Black_Measles)": {
+        "correct": 207,
+        "support": 207
+      },
+      "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": {
+        "correct": 161,
+        "support": 161
+      },
+      "Orange___Haunglongbing_(Citrus_greening)": {
+        "correct": 824,
+        "support": 826
+      },
+      "Peach___Bacterial_spot": {
+        "correct": 345,
+        "support": 345
+      },
+      "Peach___healthy": {
+        "correct": 54,
+        "support": 54
+      },
+      "Pepper,_bell___Bacterial_spot": {
+        "correct": 136,
+        "support": 150
+      },
+      "Pepper,_bell___healthy": {
+        "correct": 208,
+        "support": 222
+      },
+      "Potato___Early_blight": {
+        "correct": 148,
+        "support": 150
+      },
+      "Potato___Late_blight": {
+        "correct": 143,
+        "support": 150
+      },
+      "Potato___healthy": {
+        "correct": 23,
+        "support": 23
+      },
+      "Raspberry___healthy": {
+        "correct": 56,
+        "support": 56
+      },
+      "Soybean___healthy": {
+        "correct": 759,
+        "support": 764
+      },
+      "Strawberry___Leaf_scorch": {
+        "correct": 118,
+        "support": 118
+      },
+      "Strawberry___healthy": {
+        "correct": 68,
+        "support": 68
+      },
+      "Tomato___Bacterial_spot": {
+        "correct": 314,
+        "support": 319
+      },
+      "Tomato___Early_blight": {
+        "correct": 143,
+        "support": 150
+      },
+      "Tomato___Late_blight": {
+        "correct": 142,
+        "support": 146
+      },
+      "Tomato___Leaf_Mold": {
+        "correct": 141,
+        "support": 143
+      },
+      "Tomato___Septoria_leaf_spot": {
+        "correct": 136,
+        "support": 139
+      },
+      "Tomato___Spider_mites Two-spotted_spider_mite": {
+        "correct": 246,
+        "support": 251
+      },
+      "Tomato___Target_Spot": {
+        "correct": 207,
+        "support": 211
+      },
+      "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+        "correct": 405,
+        "support": 409
+      },
+      "Tomato___healthy": {
+        "correct": 146,
+        "support": 146
+      }
+    }
+  },
+  "unresolved": {
+    "rows": 1948,
+    "correct": 1932,
+    "accuracy": 0.9917864476386037,
+    "accuracy_95ci": [
+      0.9866990558257958,
+      0.9949379786548711
+    ],
+    "classes_present": 13,
+    "macro_f1_present_classes": 0.9894634485244751,
+    "per_class_recall": {
+      "Background_without_leaves": {
+        "correct": 173,
+        "support": 173
+      },
+      "Corn___Cercospora_leaf_spot Gray_leaf_spot": {
+        "correct": 70,
+        "support": 77
+      },
+      "Corn___Common_rust": {
+        "correct": 178,
+        "support": 179
+      },
+      "Corn___Northern_Leaf_Blight": {
+        "correct": 146,
+        "support": 148
+      },
+      "Corn___healthy": {
+        "correct": 174,
+        "support": 174
+      },
+      "Grape___healthy": {
+        "correct": 62,
+        "support": 63
+      },
+      "Squash___Powdery_mildew": {
+        "correct": 275,
+        "support": 275
+      },
+      "Strawberry___Leaf_scorch": {
+        "correct": 48,
+        "support": 48
+      },
+      "Tomato___Late_blight": {
+        "correct": 138,
+        "support": 140
+      },
+      "Tomato___Septoria_leaf_spot": {
+        "correct": 126,
+        "support": 127
+      },
+      "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+        "correct": 394,
+        "support": 395
+      },
+      "Tomato___Tomato_mosaic_virus": {
+        "correct": 56,
+        "support": 56
+      },
+      "Tomato___healthy": {
+        "correct": 92,
+        "support": 93
+      }
+    }
+  },
+  "note": "Macro-F1 averages only classes present in each cohort, so cohorts with different class mixes are not directly comparable on macro-F1."
+}
