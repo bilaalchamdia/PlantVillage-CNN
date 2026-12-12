@@ -99,8 +99,9 @@ The application uses the selected Phase10 V1 inference checkpoint,
 trained with seed 42 and selected at epoch 26. Its configuration and
 label mapping are stored in `configs/selected_model.json`.
 
-Obtain the exact checkpoint through an authorised distribution channel,
-then create the following directory if it does not already exist:
+Obtain the regenerated inference checkpoint (`selected_model.pt`) through
+an authorised distribution channel, then create the following directory
+if it does not already exist:
 
 ```bash
 mkdir -p artifacts/phase12
@@ -121,7 +122,7 @@ artifacts/phase12/selected_model.pt
 Expected SHA-256:
 
 ```text
-4db40b76f1788373ad0de09a0b0607f2a9fab9b4be0d61bd44348cd4b79a8fa0
+92731504770c1201084f2bc96bab833110e61c54c4d54773c5111b44c488d0af
 ```
 
 To verify the file on macOS:
@@ -144,6 +145,28 @@ Get-FileHash .\artifacts\phase12\selected_model.pt -Algorithm SHA256
 
 The inference code also checks this hash, the model architecture, dataset
 revision, label order and preprocessing contract before loading the model.
+
+### Checkpoint provenance
+
+The inference checkpoint was regenerated from the original Phase10 seed42
+checkpoint, using the repository's `scripts/prepare_handoff.py` export
+script. The source checkpoint's SHA-256 matches the original recorded
+`source_sha256` in the model configuration. All 50 tensors of the exported
+class network exactly match the corresponding source tensors. The predictor
+was tested on three synthetic images and produced the same logits as the
+class-only network loaded directly from the source checkpoint.
+
+The regenerated file has a different binary SHA-256 from the historical
+inference export used in the saved evaluation:
+
+```text
+4db40b76f1788373ad0de09a0b0607f2a9fab9b4be0d61bd44348cd4b79a8fa0
+```
+
+The current configuration uses the regenerated file's SHA-256 shown above.
+All other model configuration values are unchanged. No retraining or new
+reserved-test evaluation was performed; the saved evaluation files retain
+their original checkpoint and configuration hashes.
 
 **The model weights are not bundled with this source-only repository.**
 The web interface can launch without the checkpoint, but predictions
@@ -239,7 +262,8 @@ The recorded Protocol E evaluation of the selected model produced:
 | Macro-F1 | 97.69% | 97.92% |
 | Top-five accuracy | 99.85% | 99.75% |
 
-These figures are from the saved evaluation results, not live estimates
+These figures are from the saved evaluation of the historical inference
+export, not a new evaluation of the regenerated file or a live estimate
 of field performance. The reserved test set was evaluated after model
 selection. Earlier image-level split results are not directly comparable
 because photographs of the same physical leaves could appear across

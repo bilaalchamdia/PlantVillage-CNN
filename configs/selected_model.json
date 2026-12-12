@@ -78,7 +78,7 @@
     "Probabilities are uncalibrated",
     "Sealed test not evaluated"
   ],
-  "checkpoint_sha256": "4db40b76f1788373ad0de09a0b0607f2a9fab9b4be0d61bd44348cd4b79a8fa0",
+  "checkpoint_sha256": "92731504770c1201084f2bc96bab833110e61c54c4d54773c5111b44c488d0af",
   "local_checkpoint": "artifacts/phase12/selected_model.pt",
   "selection_policy": "Highest validation macro-F1 among primary seed42 Protocol E completed controlled candidates; seed repetitions not promoted retrospectively",
   "validation": {
